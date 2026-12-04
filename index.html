@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CCMB — Center for Computational Medicine &amp; Bioinformatics</title>
+<meta name="description" content="Center for Computational Medicine and Bioinformatics (CCMB) at the University of Michigan.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="#" data-page="home">
+      <img src="img/logos/block_m-hex.png" alt="University of Michigan" class="brand-mark">
+      <span class="brand-text">
+        <strong>CCMB</strong>
+        <em>Center for Computational Medicine &amp; Bioinformatics</em>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#" data-page="home" class="nav-link active">About</a>
+      <a href="#" data-page="faculty" class="nav-link">Faculty</a>
+      <a href="#" data-page="calendar" class="nav-link">Events</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ABOUT -->
+  <section id="home" class="page active">
+    <div class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">University of Michigan</p>
+        <h1>Center for Computational Medicine &amp; Bioinformatics</h1>
+        <p class="lead">A premier interdisciplinary hub advancing biomedical discovery through computation, data science, and collaboration across U&#8209;M schools and colleges.</p>
+        <div class="hero-actions">
+          <a href="#" data-page="faculty" class="btn btn-primary">Explore Our Faculty</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="stat-strip">
+      <div class="container stat-strip-inner">
+        <div class="stat-item">
+          <div class="stat-value">140+</div>
+          <div class="stat-label">Affiliated Faculty</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">6</div>
+          <div class="stat-label">U&#8209;M Schools &amp; Colleges</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value">Weekly</div>
+          <div class="stat-label">Seminar Series, Fall &amp; Winter</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <section class="panel">
+        <h2 class="section-title">About CCMB</h2>
+        <p>The Center for Computational Medicine and Bioinformatics (CCMB) is a premier interdisciplinary hub at the University of Michigan, dedicated to driving innovative research and cross-campus collaboration. Closely integrated with the Department of Computational Medicine and Bioinformatics (DCMB), our center serves as a vital bridge where experts from diverse schools and departments unite to advance biomedical knowledge &mdash; translating complex discovery into transformative clinical applications.</p>
+
+        <div class="grid-2 align-center">
+          <div>
+            <h3>Collaborative Expertise</h3>
+            <p>CCMB members are experts across bioinformatics, biomedical data science, translational precision health informatics, and AI, drawn from the Medical School, College of Engineering, LSA, College of Pharmacy, School of Public Health, and School of Information. About half study the mathematics, statistics, and computational methods underlying bioinformatics; the other half apply those methods in the biological and clinical sciences. Faculty are also available to co-mentor students in DCMB's Bioinformatics Graduate Program.</p>
+            <a href="#" data-page="faculty" class="link-accent">Meet our faculty &rarr;</a>
+          </div>
+          <div class="faculty-teaser">
+            <h4 class="new-faculty-heading">Announcing our latest CCMB faculty members</h4>
+            <div id="homeFacultyTeaser" class="faculty-teaser-grid new-faculty-grid" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="seminar-callout">
+          <div class="seminar-callout-heading">
+            <h3>CCMB Seminar Series</h3>
+            <p>A weekly seminar series with DCMB, featuring leading scientists in computational medicine, bioinformatics, machine learning, and AI. Public, and open to all.</p>
+          </div>
+          <div class="seminar-callout-meta">
+            <div class="seminar-meta-item"><span class="seminar-meta-label">When</span>Wednesdays, 4&ndash;5&nbsp;pm EST &middot; Fall &amp; Winter terms</div>
+            <div class="seminar-meta-item"><span class="seminar-meta-label">Where</span>U&#8209;M Medical Science Building&nbsp;1 (MS1), Room&nbsp;4B700 &middot; also on Zoom</div>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="seminar-callout popup-callout">
+          <div class="seminar-callout-heading">
+            <h3>CCMB Tuesday Popup Series</h3>
+            <p>Welcome to the CCMB Tuesday Popup Series, a dynamic weekly gathering hosted by the <a href="http://medschool.umich.edu/departments/computational-medicine-bioinformatics/ccmb" target="_blank" rel="noopener" class="link-accent">Center for Computational Medicine &amp; Bioinformatics</a>. Located in the CCMB/DCMB B&#8209;wing seminar space (Room&nbsp;4B700), these sessions are designed to cultivate our bioinformatics community and foster interdisciplinary research.</p>
+            <p>By bridging the gap between clinical data, cutting-edge Generative AI, and interdisciplinary collaboration, the Tuesday Popups provide an informal, high-impact environment to troubleshoot research challenges, master new technologies, and connect with colleagues across Michigan Medicine.</p>
+          </div>
+
+          <div class="popup-series-list">
+            <div class="popup-series-item">
+              <div class="popup-series-top">
+                <span class="popup-series-name">Biomedical GenAI Learning Community</span>
+                <span class="popup-series-cadence">Bi-weekly &middot; 3&ndash;4&nbsp;pm</span>
+              </div>
+              <p class="popup-series-desc">Student-led and open to all, exploring GenAI tools, AI-augmented research workflows, and how to stay critical and "human" while using them.</p>
+              <a href="https://medschool.umich.edu/departments/computational-medicine-bioinformatics/ccmb-tuesday-popup-biomedical-gen-ai-learning-community" target="_blank" rel="noopener" class="link-accent">Sign up &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel join-panel">
+        <div class="grid-2 align-center">
+          <div>
+            <h2 class="section-title">Work With Us</h2>
+            <p class="lead-sm">Over 140 U&#8209;M faculty from all areas of campus are affiliated with the center. We invite researchers engaged in bioinformatics and computational medicine to join our vibrant community.</p>
+            <p class="muted">Questions about the process? Contact <a href="mailto:sviland@med.umich.edu" class="link-accent">Sara Whisenant</a>.</p>
+          </div>
+          <div class="cta-card">
+            <h4>Ready to Join?</h4>
+            <p class="muted">Access the official CCMB Affiliated Faculty Application.</p>
+            <a href="https://umichumhs.ut1.qualtrics.com/jfe/form/SV_9NS0XszexihFk5T" target="_blank" rel="noopener" class="btn btn-primary btn-block">CCMB Affiliated Faculty Application</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <!-- FACULTY -->
+  <section id="faculty" class="page">
+    <div class="container">
+      <h2 class="section-title">Center Leadership</h2>
+      <div class="leadership-grid">
+        <div class="leader-card">
+          <div class="leader-photo-wrap">
+            <img src="img/faculty/gomenn.jpg" alt="Gilbert S. Omenn" class="leader-photo" onerror="handleImgError(this)">
+            <div class="fallback-avatar" data-initials="GO" hidden></div>
+          </div>
+          <div class="leader-info">
+            <h4>Gilbert S. Omenn, MD, PhD</h4>
+            <p class="leader-role">Director of CCMB</p>
+            <p class="leader-title">Harold T. Shapiro Distinguished University Professor of Medicine</p>
+            <p class="leader-title">Professor of Computational Medicine and Bioinformatics; Internal Medicine; Human Genetics; Environmental Health Sciences</p>
+            <a href="mailto:gomenn@umich.edu" class="link-accent">gomenn@umich.edu</a>
+          </div>
+        </div>
+
+        <div class="leader-card">
+          <div class="leader-photo-wrap">
+            <img src="img/faculty/mtewari.jpg" alt="Muneesh Tewari" class="leader-photo" onerror="handleImgError(this)">
+            <div class="fallback-avatar" data-initials="MT" hidden></div>
+          </div>
+          <div class="leader-info">
+            <h4>Muneesh Tewari, MD, PhD</h4>
+            <p class="leader-role">Co-Director of CCMB</p>
+            <p class="leader-title">Ray and Ruth Anderson&ndash;Laurence M. Sprague Memorial Research Professor of Internal Medicine</p>
+            <p class="leader-title">Associate Division Chief, Basic Research, Medical School</p>
+            <p class="leader-title">Professor of Biomedical Engineering, Medical School and College of Engineering</p>
+            <a href="mailto:mtewari@umich.edu" class="link-accent">mtewari@umich.edu</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="faculty-header">
+        <h2 class="section-title mb-0">Affiliated Faculty</h2>
+      </div>
+
+      <div class="faculty-filters">
+        <div class="search-wrap">
+          <input type="text" id="facultySearch" placeholder="Search by name, department, or keyword&hellip;" autocomplete="off">
+        </div>
+        <div class="filter-wrap">
+          <select id="deptFilter" aria-label="Filter by department">
+            <option value="">All Departments</option>
+          </select>
+        </div>
+      </div>
+
+      <p id="facultyStatus" class="muted status-line">Loading faculty directory&hellip;</p>
+
+      <div id="facultyGrid" class="faculty-grid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- CALENDAR -->
+  <section id="calendar" class="page">
+    <div class="container">
+      <h2 class="section-title">CCMB Events</h2>
+      <p class="muted">Weekly seminars, workshops, and center events. Subscribe to stay up to date.</p>
+      <div class="calendar-frame">
+        <iframe
+          src="https://calendar.google.com/calendar/embed?src=c_7d1315ad9a87265806065404feedcc86d214cdada39bd3c6114a45c958ebed32%40group.calendar.google.com&ctz=America%2FNew_York&mode=MONTH&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0"
+          style="border:0" width="100%" height="650" frameborder="0" scrolling="no"
+          title="CCMB Events Calendar"></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; <span id="year"></span> Center for Computational Medicine &amp; Bioinformatics, University of Michigan.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

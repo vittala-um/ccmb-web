@@ -1,0 +1,6 @@
+# Mac clutter
+.DS_Store
+
+# Not part of the public website
+_backup original faculty photos/
+google app script files/
